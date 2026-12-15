@@ -29,4 +29,5 @@ The website provides an overview of my development journey and work.
 Jyothi Alawala
 
 [GitHub](https://github.com/alawalajyothi) | [LinkedIn](https://www.linkedin.com/in/jyothi-alawala-8b15533aa/)
+
 <img width="949" height="501" alt="Screenshot 2026-11-12 135241" src="https://github.com/user-attachments/assets/74e7f451-d64f-4a69-ab96-65ab374cf244" />
